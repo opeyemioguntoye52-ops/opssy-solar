@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+
+  /* Reference-derived palette: deep royal navy, cobalt blue, ice mist, crisp white, cool slate */
+  --color-navy-950: #041a4b;
+  --color-navy-900: #072463;
+  --color-navy-800: #0a307f;
+  --color-cobalt-700: #0e43a6;
+  --color-cobalt-600: #1350be;
+  --color-cobalt-500: #2266dc;
+  --color-ice-200: #b9d3ff;
+  --color-ice-100: #dce9ff;
+  --color-snow-50: #f4f7fb;
+  --color-border-cool: #d8e2f0;
+  --color-slate-body: #344767;
+  --color-slate-muted: #5c6f8e;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-body);
+    color: var(--color-navy-900);
+    background-color: var(--color-navy-950);
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+  }
+
+  /* Ensure anchor navigation clears the fixed header cleanly */
+  section[id],
+  footer[id] {
+    scroll-margin-top: 72px;
+  }
+}
+
+.hero-display-text {
+  font-family: var(--font-display);
+  background: linear-gradient(180deg, #ffffff 12%, #d8e7ff 62%, #9dc0fb 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.hero-cobalt-backdrop {
+  background:
+    radial-gradient(ellipse 88% 58% at 50% 42%, #1350be 0%, #0b368f 42%, #051d55 76%, #041845 100%);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

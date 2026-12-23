@@ -1,0 +1,6 @@
+{
+  "name": "Opssy Solar Companies",
+  "description": "Reliable solar panel, hybrid inverter, and lithium battery installations for homes, offices, and businesses across Oshodi and Lagos, Nigeria.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
